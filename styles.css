@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+    background-color: rgb(57, 45, 80);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.section-one {
+    background-color: rgb(57, 45, 80);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 80px;
+    flex-wrap: wrap;
+}
+
+.web-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 400px;
+}
+
+.web-title {
+    display: flex;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.web-subtext {
+    display: flex;
+    font-size: 16px;
+    font-weight: 0;
+}
+
+.sign-up {
+    display: flex;
+}
+
+button {
+    background: rgb(126, 156, 255);
+    font-family: Roboto, sans-serif;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 32px;
+    color: white;
+    font-weight: bold;
+}
+
+.main-image img {
+    max-height: 300px;
+}
+
+
+.section-two {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 200px;
+    gap: 20px
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.illustration img {
+    width: 120px;
+}
+
+.card-subtext {
+    text-align: center;
+    max-width: 200px;
+    font-size: 14px;
+
+}
